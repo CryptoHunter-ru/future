@@ -302,4 +302,53 @@ a, button, .btn, .card, .nav a {
   padding: 4px 10px;
   border-radius: 20px;
   box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}/* 1. Чуть уменьшить размеры заголовков и HERO на мелких экранах */
+@media (max-width: 600px) {
+  .hero {
+    padding: 56px 0 40px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+    line-height: 1.15;
+  }
+
+  .lead {
+    font-size: 16px;
+  }
+
+  .stats {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .stats li {
+    width: 100%;
+  }
+
+  .header-inner {
+    padding: 12px 0;
+  }
+}
+
+/* 2. Сделать кнопки удобнее для пальца */
+.btn,
+.cta .btn-primary,
+.cta .btn-ghost {
+  min-height: 44px;
+  font-size: 15px;
+}
+
+/* 3. Фикс для длинного меню на маленьких телефонах */
+@media (max-width: 900px) {
+  .nav {
+    max-width: 220px;
+  }
+}
+
+/* 4. Чуть больше воздуха по краям экрана */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
 }
